@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "706569612788",
+    "project_id": "waqaf-app",
+    "storage_bucket": "waqaf-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706569612788:android:4adeb9a0b6447f2fbbdda1",
+        "android_client_info": {
+          "package_name": "com.example.waqaf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR69ako9xg85yZ-UM6B_vkjih7iyvPBFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706569612788:android:45da5ffb6d376b3bbbdda1",
+        "android_client_info": {
+          "package_name": "com.example.waqafApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR69ako9xg85yZ-UM6B_vkjih7iyvPBFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
